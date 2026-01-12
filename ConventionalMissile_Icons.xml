@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+	<IconTextureAtlases>
+		<Row Name="ATLAS_ICON_TNW" IconSize="28" Filename="ICON_TNW_28"/>
+		<Row Name="ATLAS_ICON_EMP" IconSize="28" Filename="ICON_EMP_28"/>
+		<Row Name="ATLAS_ICON_WMD_EMP" IconSize="22" Filename="ICON_WMD_EMP_22.dds"/>
+		<Row Name="ATLAS_ICON_WMD_TNW" IconSize="22" Filename="ICON_WMD_TNW_22.dds"/>
+		<Row Name="ATLAS_ICON_WMD_TNW" IconSize="38" Filename="ICON_WMD_TNW_38.dds"/>
+		<Row Name="ATLAS_ICON_WMD_TNW" IconSize="50" Filename="ICON_WMD_TNW_50.dds"/>
+		<Row Name="ATLAS_ICON_WMD_TNW" IconSize="64" Filename="ICON_WMD_TNW_64.dds"/>
+		<Row Name="ATLAS_ICON_WMD_TNW" IconSize="256" Filename="ICON_WMD_TNW_256.dds"/>
+		<Row Name="ATLAS_ICON_WMD_EMP" IconSize="38" Filename="ICON_WMD_EMP_38.dds"/>
+		<Row Name="ATLAS_ICON_WMD_EMP" IconSize="50" Filename="ICON_WMD_EMP_50.dds"/>
+		<Row Name="ATLAS_ICON_WMD_EMP" IconSize="64" Filename="ICON_WMD_EMP_64.dds"/>
+		<Row Name="ATLAS_ICON_WMD_EMP" IconSize="256" Filename="ICON_WMD_EMP_256.dds"/>
+	</IconTextureAtlases>
+	<IconDefinitions>
+		<Row Name="TNW" Atlas="ATLAS_ICON_TNW" Index="0"/>
+		<Row Name="EMP" Atlas="ATLAS_ICON_EMP" Index="0"/>
+		<Row Name="WMD_TNW" Atlas="ATLAS_ICON_WMD_TNW" Index="0"/>
+		<Row Name="WMD_EMP" Atlas="ATLAS_ICON_WMD_EMP" Index="0"/>
+		<Row Name="ICON_PROJECT_SKYNET" Atlas="ICON_ATLAS_PROJECTS" Index="3"/>
+		<Row Name="ICON_PROJECT_TALOS" Atlas="ICON_ATLAS_XP2_PROJECTS" Index="7"/>
+		<Row Name="ICON_PROJECT_TNW" Atlas="ATLAS_ICON_WMD_TNW" Index="0"/>
+		<Row Name="ICON_PROJECT_EMP" Atlas="ATLAS_ICON_WMD_EMP" Index="0"/>
+	</IconDefinitions>
+</GameData>

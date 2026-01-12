@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- MissileProject_Gameplay -->
+<!-- Author: Professional -->
+<!-- DateCreated: 1/12/2026 11:09:28 PM -->
+<GameData>
+	<Types>
+		<Row Type="PROJECT_CONVENTIONAL_MISSILE" Kind="KIND_PROJECT"/>
+	</Types>
+	<Projects>
+		<Row ProjectType="PROJECT_CONVENTIONAL_MISSILE" Name="LOC_PROJECT_CONVENTIONAL_MISSILE_NAME" ShortName="LOC_PROJECT_CONVENTIONAL_MISSILE_NAME" Description="LOC_PROJECT_CONVENTIONAL_MISSILE_DESCRIPTION" PrereqTech="TECH_ROCKETRY" PrereqResource="RESOURCE_OIL" Cost="500" AdvisorType="ADVISOR_CONQUEST" WMD="true"/>
+	</Projects>
+	<Project_ResourceCosts>
+		<Row ProjectType="PROJECT_CONVENTIONAL_MISSILE" ResourceType="RESOURCE_OIL" StartProductionCost="10"/>
+	</Project_ResourceCosts>
+	<ProjectCompletionModifiers>
+		<Row>
+			<ProjectType>PROJECT_CONVENTIONAL_MISSILE</ProjectType>
+			<ModifierId>MODIFIER_PROJECT_CONVENTIONAL_MISSILE</ModifierId>
+		</Row>
+	</ProjectCompletionModifiers>
+		<Modifiers>
+			<Row>
+				<ModifierId>MODIFIER_PROJECT_CONVENTIONAL_MISSILE</ModifierId>
+				<ModifierType>MODIFIER_PLAYER_CREATE_WMD</ModifierType>
+				<RunOnce>True</RunOnce>
+				<Permanent>True</Permanent>
+			</Row>
+		</Modifiers>
+	<ModifierArguments>
+		<Row>
+			<ModifierId>MODIFIER_PROJECT_CONVENTIONAL_MISSILE</ModifierId>
+			<Name>Amount</Name>
+			<Value>1</Value>
+		</Row>
+		<Row>
+			<ModifierId>MODIFIER_PROJECT_CONVENTIONAL_MISSILE</ModifierId>
+			<Name>Type</Name>
+			<Value>WMD_CONVENTIONAL_MISSILE</Value>
+		</Row>
+	</ModifierArguments>
+</GameData>

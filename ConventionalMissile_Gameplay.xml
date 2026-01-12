@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+  <Types>
+	  <Row Type="WMD_CONVENTIONAL_MISSILE" Kind="KIND_WMD"/>
+  </Types>
+
+  <WMDs>
+	<Row WeaponType="WMD_CONVENTIONAL_MISSILE" Name="LOC_WMD_CONVENTIONAL_MISSILE_NAME" Description="LOC_WMD_CONVENTIONAL_MISSILE_DESCRIPTION" BlastRadius="0" Nuclear ="0" Maintenance="8" ICBMStrikeRange="12"/>
+  </WMDs>
+</GameData>

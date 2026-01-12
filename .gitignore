@@ -1,0 +1,19 @@
+# Build Artifacts & Temp Files
+/Build/
+/bin/
+/obj/
+*.pdb
+*.cache
+*.tmp
+*.log
+
+# IDE/Editor Specific Files
+.vs/
+*.user
+
+# Compiled Mod Packages (if generated)
+*.zip
+*.mod
+
+# Other Common Ignores
+*.bak

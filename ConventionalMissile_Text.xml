@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+  <LocalizedText>
+    <Row Tag="LOC_WMD_CONVENTIONAL_MISSILE_NAME" Language="en_US">
+      <Text>Conventional missile</Text>
+    </Row>
+    <Row Tag="LOC_WMD_CONVENTIONAL_MISSILE_DESCRIPTION" Language="en_US">
+      <Text>Conventional not nuclear ballistic missile.</Text>
+    </Row>
+	<Row Tag="LOC_PROJECT_CONVENTIONAL_MISSILE_NAME" Language="en_US">
+		<Text>Produce conventional missile</Text>
+	</Row>
+	<Row Tag="LOC_PROJECT_CONVENTIONAL_MISSILE_DESCRIPTION" Language="en_US">
+		<Text>Produces conventional missile which acts like ICBM nuke, but doesnt pollute and weaker</Text>
+	</Row>
+  </LocalizedText>
+</GameData>
